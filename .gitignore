@@ -1,0 +1,6 @@
+.DS_Store
+
+# 实拍参考图仅本地使用，不纳入版本库；来源记录保留
+/refer/*
+!/refer/README.md
+/review/
